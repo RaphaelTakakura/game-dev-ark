@@ -46,7 +46,7 @@
 
             
             <div class="dashboard_kpi">
-            <h4> Artigos Arquivados </h4>
+            <h4> Artigos <span>Arquivados</span> </h4>
             <span id="kpiArquivados"> 0 </span>
             </div>
             <div class="dashboard_kpi">
@@ -216,8 +216,8 @@ function carregarDashboard() {
         let pctgGd = comGd / total * 100
         let pctgTec = comTec / total * 100
 
-        div_pctgGd.innerHTML = `${Math.round(pctgGd)}<span style="color: white;">% Game Design </span>`
-        div_pctgTec.innerHTML = `${Math.round(pctgTec)}<span style="color: white;">% Tecnologia </span>`
+        total > 0 ? div_pctgGd.innerHTML = `${Math.round(pctgGd)}<span style="color: white;">% Game Design </span>` : div_pctgTec.innerHTML = `<span style="color: white;"> Nenhum comentário encontrado! </span>`
+        total > 0 ? div_pctgTec.innerHTML = `${Math.round(pctgTec)}<span style="color: white;">% Tecnologia </span>` : div_pctgTec.innerHTML = `<span style="color: white;"> Nenhum comentário encontrado! </span>`
     })
     .catch(function (erro) {
         console.error("Erro pegarDados3:", erro.message || erro);

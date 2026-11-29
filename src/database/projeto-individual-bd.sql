@@ -48,14 +48,20 @@ INSERT INTO artigo VALUES
 INSERT INTO artigo VALUES
 (DEFAULT, 'Clareza na Transmissão de Informações', NOW(), 1);
 
+INSERT INTO artigo VALUES
+(DEFAULT, 'Modelos de Monetização', NOW(), 1);
+
 SELECT * FROM interesse;
 SELECT * FROM artigo;
 SELECT * FROM usuario;
 SELECT * FROM comentario;
 SELECT * FROM artigo_arquivado;
 
+INSERT INTO usuario VALUES
+(1, 'Admin', '@Senha12345', 'adm@email.com', '2026-11-22 13:30:22', 2);
+
 INSERT INTO comentario VALUES
-(1, 'Comentário Teste', NOW(), 'Esse comentário é um teste de conexão.', 1,1);
+(1, 'Comentário Teste', NOW(), 'Esse comentário é um teste de conexão.', 1, 1);
 
 -- Comandos para pegar os dados da dashboard
 
