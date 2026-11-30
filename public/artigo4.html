@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title> Introdução ao GameMaker </title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+
+    <script src="js/script_comentarios.js" defer></script>
+    <script src="js/script_arquivar.js" defer></script>
+    <script src="js/script_geral.js" async></script>
+
+</head>
+
+<body data-artigo-id="4">
+
+    <div class="header">
+
+        <span class="logo"> < <a href="index.html"> game-dev-ark </a> > </span>
+        
+        <ul class="navbar">
+            <li>
+                <a href="index.html"> Home </a>
+            </li>
+            <li>    
+                <a href="artigoMain.html"> Artigos </a>
+            </li>
+            <li id="login_perfil">
+                <a href="cadastro.html"> Cadastro </a>
+            </li>
+            <li id="login_deslogar">
+                <a href="login.html"> Login </a>
+            </li>
+        </ul>
+
+    </div>
+
+    <div class="classe_padronizacao">
+
+        <h1 class="artigo_titulo"> Introdução ao GameMaker </h1>
+
+        <img src="assets/imgs/gamemaker.jpg">
+
+        <p>
+
+            O GameMaker é uma engine voltada à criação de jogos 2D. Ela é promovida como uma engine fácil de usar e voltada ao desenvolvimento de jogos independentes. <br><br> A linguagem de programação utilizada pela engine é uma de criação própria, o GML (GameMaker Language), que estruturalmente é similar ao JavaScript e ao C. <br><br> 
+            Se você não é muito familiar com programação, a engine também possibilita a criação do código do jogo através do 'GML Visual', uma versão abstraída da linguagem que permite você programar um jogo arrastando e soltando elementos gráficos, como ilustrado na imagem abaixo.
+
+        </p>
+
+        <img src="assets/imgs/gmlvis.jpg">
+
+        <p>
+
+            No <a class="classe_padronizacao_links" href="https://gamemaker.io/pt-BR"> site oficial </a> da engine, você poderá encontrar diversos materiais de apoio, como a documentação oficial do código e como usá-lo, tutoriais de como utilizar a engine da melhor maneira possível, pacotes de recursos que você pode utilizar nos seus videogames, blogs com notícias e atualizações da engine e uma área para interação da comunidade.
+
+        </p>
+
+        <img src="assets/imgs/tutoriais-gm.png">
+
+        <p>
+
+            A utilização do GameMaker para a produção de jogos é gratuita, isso somado com a interface de programação amigável torna ela uma ótima engine introdutória se você está começando sua jornada de desenvolvimento de jogos. <br><br> 
+            Mesmo se você é familiar com a área, o GameMaker ainda é uma ótima engine para a comercialização do seu jogo. Diversos jogos populares foram desenvolvidos no GameMaker, como <a href="https://store.steampowered.com/app/391540/Undertale/" class="classe_padronizacao_links"> Undertale </a> e <a href="https://store.steampowered.com/app/219150/Hotline_Miami/" class="classe_padronizacao_links"> Hotline Miami </a>
+
+        </p>
+
+        <button id="botao_arquivar" class="botao_arquivar"> Arquivar Artigo </button>
+    
+        </div>
+
+        <div class="area_comentarios">
+
+            <h2 class="comentario_titulo"> Comentários</h2>
+
+            <div class="container_comentarios">
+                    
+            <span style="font-size: 30px; padding: 10px; color: rgb(8, 0, 80);"> < <span style="color:white"> Publicar Comentário </span> > </span>
+                
+                <form id="form_comentario" onsubmit="return publicarComentario(event)">
+
+                        <label> Título: </label>
+                        <br>
+                        <input name="titulo" id="titulo" maxlength="100" type="text">
+                        <br>
+                        <label> Conteúdo (máximo de 300 caracteres): </label>
+                        <br>
+                        <textarea name="descricao" id="textarea_descricao" maxlength="300" rows="5"></textarea>
+                        <br>
+                        <button>Enviar</button>
+
+                    </form>
+                    <br>
+                    <div id="feedback_comentario" style="color: white; font-weight: bold;"></div>
+            </div>
+
+            <div id="feed_comentarios" class="card_comentario"></div>
+
+        </div>
+    </div>
+
+    </div>
+
+    <div class="footer">
+        <span>Esse projeto utiliza códigos do <a href="https://github.com/BandTec/web-data-viz" class="classe_padronizacao_links"> web-data-viz </a></span>
+    </div>
+    
+</body>
+
+</html>
